@@ -1,0 +1,3 @@
+applications:
+- name: AppID0z-node-edf5d202-b3bf-49db-a28c-583398d9ad5b
+  memory: 256M

@@ -1,0 +1,9 @@
+{
+  "clientId": "13cead16-0c49-4662-abad-f245c10e5f98",
+  "oauthServerUrl": "https://au-syd.appid.cloud.ibm.com/oauth/v4/edf5d202-b3bf-49db-a28c-583398d9ad5b",
+  "profilesUrl": "https://au-syd.appid.cloud.ibm.com",
+  "secret": "ZTYxNzc2OTgtMTZmMC00NTgxLWJlN2EtN2VhMzAzN2Y3YmU0",
+  "tenantId": "edf5d202-b3bf-49db-a28c-583398d9ad5b",
+  "redirectUri": "http://localhost:3000/ibm/cloud/appid/callback"
+  
+}
